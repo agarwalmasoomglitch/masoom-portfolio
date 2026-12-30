@@ -67,6 +67,9 @@
   .why-sub{color:var(--muted);font-size:18px;line-height:1.55;max-width:600px;margin:16px auto 0}
   .why-shot{aspect-ratio:16/9;max-width:920px;margin:36px auto 0}
   .why-cta{text-align:center;margin-top:26px}
+  .clip-row{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:22px}
+  .clip-row .clip-t{font-size:15px}
+  @media(max-width:620px){.clip-row{grid-template-columns:1fr;gap:14px}}
   .shot .grad{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,10,6,0) 42%,rgba(10,10,6,.58) 74%,rgba(10,10,6,.9))}
   .shot .cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;color:#fff}
   .shot .cap .k{font-family:'Space Grotesk',sans-serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ffe3a6}
@@ -294,15 +297,7 @@
   <!-- 02 REACH -->
   <section class="feature rev">
     <div class="f-media rv">
-      <div class="stack">
-        <a class="shot main" href="https://www.youtube.com/@Indiainvestbetter" target="_blank" rel="noopener"><img src="assets/podcast-arun.jpg" alt="Masoom in studio with Prof. Arun Kumar" /><div class="grad"></div><span class="pin">150K+ views</span><div class="cap"><div class="k">India's leading economist</div><div class="t">Prof. Arun Kumar, on camera</div></div></a>
-        <div class="clips">
-          <a class="clip" href="https://www.youtube.com/watch?v=fkTRIGuE2oA" target="_blank" rel="noopener"><img src="assets/yt-nitin.jpg" alt="Episode with forensic analyst Nitin Mangal" /><span class="pl"><svg width="14" height="14" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Investor red flags · ft. Nitin Mangal</span></a>
-          <a class="clip" href="https://www.youtube.com/watch?v=DVfGV0CCU8k" target="_blank" rel="noopener"><img src="assets/yt-anushi.jpg" alt="CA or MBA — ft. Anushi (AIR 24) and Vishnu (IIM-C)" /><span class="pl"><svg width="14" height="14" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">CA vs MBA · ft. Anushi (AIR 24)</span></a>
-          <a class="clip" href="https://www.youtube.com/watch?v=z8vkbHuQEp8" target="_blank" rel="noopener"><img src="assets/yt-literacy.jpg" alt="Master Financial Literacy in 34 Minutes" /><span class="pl"><svg width="14" height="14" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Financial literacy in 34 min</span></a>
-          <a class="clip" href="https://www.youtube.com/watch?v=0U1SDMCwsjg" target="_blank" rel="noopener"><img src="assets/yt-story.jpg" alt="Story Beats Spreadsheet: How Narratives Set Valuations" /><span class="pl"><svg width="14" height="14" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Story beats spreadsheet</span></a>
-        </div>
-      </div>
+      <a class="shot main" href="https://www.youtube.com/@Indiainvestbetter" target="_blank" rel="noopener"><img src="assets/podcast-arun.jpg" alt="Masoom in studio with Prof. Arun Kumar" /><div class="grad"></div><span class="pin">150K+ views</span><div class="cap"><div class="k">India's leading economist</div><div class="t">Prof. Arun Kumar, on camera</div></div></a>
     </div>
     <div class="f-copy rv">
       <span class="f-num">02 — Reach</span>
@@ -315,6 +310,13 @@
       </div>
     </div>
   </section>
+
+  <div class="clip-row rv">
+    <a class="clip" href="https://www.youtube.com/watch?v=fkTRIGuE2oA" target="_blank" rel="noopener"><img src="assets/yt-nitin.jpg" alt="Episode with forensic analyst Nitin Mangal" /><span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Investor red flags · ft. Nitin Mangal</span></a>
+    <a class="clip" href="https://www.youtube.com/watch?v=DVfGV0CCU8k" target="_blank" rel="noopener"><img src="assets/yt-anushi.jpg" alt="CA or MBA — ft. Anushi (AIR 24) and Vishnu (IIM-C)" /><span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">CA vs MBA · ft. Anushi (AIR 24)</span></a>
+    <a class="clip" href="https://www.youtube.com/watch?v=z8vkbHuQEp8" target="_blank" rel="noopener"><img src="assets/yt-literacy.jpg" alt="Master Financial Literacy in 34 Minutes" /><span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Financial literacy in 34 min</span></a>
+    <a class="clip" href="https://www.youtube.com/watch?v=0U1SDMCwsjg" target="_blank" rel="noopener"><img src="assets/yt-story.jpg" alt="Story Beats Spreadsheet: How Narratives Set Valuations" /><span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span><span class="clip-t">Story beats spreadsheet</span></a>
+  </div>
 
   <!-- 03 TEACH -->
   <section class="feature">
