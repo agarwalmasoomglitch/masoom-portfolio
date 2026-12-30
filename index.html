@@ -61,6 +61,12 @@
   .shot{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-lg);background:#0c0c08;display:block}
   .shot img,.shot video{width:100%;height:100%;object-fit:cover;display:block}
   #vtile img,#vtile video{object-position:76% center}
+  .why-band{padding:86px 0 92px}
+  .why{max-width:720px;margin:0 auto;text-align:center}
+  .why h2{margin:12px 0 0}
+  .why-sub{color:var(--muted);font-size:18px;line-height:1.55;max-width:600px;margin:16px auto 0}
+  .why-shot{aspect-ratio:16/9;max-width:920px;margin:36px auto 0}
+  .why-cta{text-align:center;margin-top:26px}
   .shot .grad{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,10,6,0) 42%,rgba(10,10,6,.58) 74%,rgba(10,10,6,.9))}
   .shot .cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;color:#fff}
   .shot .cap .k{font-family:'Space Grotesk',sans-serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ffe3a6}
@@ -371,6 +377,28 @@
   </section>
 </div>
 
+<!-- THE WHY (mission film) -->
+<section class="why-band" id="why">
+  <div class="wrap">
+    <div class="why rv">
+      <span class="kicker">The why</span>
+      <h2 class="disp">This is what all of it is for.</h2>
+      <p class="why-sub">India Invest Better isn't a side project — it's the reason I built every piece above. This is the film that says why: who gets hurt, and what I'm building to change it.</p>
+    </div>
+    <div class="shot why-shot rv" id="adtile">
+      <img class="poster" id="adposter" src="assets/iib-ad-poster.jpg" alt="India Invest Better — the mission film" />
+      <video id="adplayer" preload="none" playsinline poster="assets/iib-ad-poster.jpg"><source src="assets/iib-ad.mp4" type="video/mp4" /></video>
+      <div class="grad"></div>
+      <button class="play" aria-label="Play the India Invest Better film"><span class="ring"><svg width="24" height="24" viewBox="0 0 24 24" fill="#17160F"><path d="M8 5v14l11-7z"/></svg></span></button>
+      <div class="cap"><div class="k">The film · India Invest Better</div><div class="t">Why I'm building it</div></div>
+    </div>
+    <div class="why-cta rv">
+      <a href="https://indiainvestbetter.in" target="_blank" rel="noopener" class="btn btn-primary">Visit India Invest Better
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section class="about-band">
   <div class="wrap">
@@ -474,8 +502,7 @@
   const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){animateCount(e.target);cio.unobserve(e.target);}})},{threshold:.6});
   document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
-  (function(){const play=document.getElementById('vplay'),video=document.getElementById('vplayer'),poster=document.getElementById('vposter'),grad=document.getElementById('vgrad'),cap=document.getElementById('vcap');
-    if(!play)return;play.addEventListener('click',()=>{poster.style.opacity='0';play.style.display='none';if(grad)grad.style.opacity='0';if(cap)cap.style.opacity='0';video.setAttribute('controls','');video.play().catch(()=>{});});})();
+  (function(){document.querySelectorAll('.shot .play').forEach(function(play){var shot=play.closest('.shot');var video=shot.querySelector('video');if(!video)return;var poster=shot.querySelector('.poster');var grad=shot.querySelector('.grad');var cap=shot.querySelector('.cap');play.addEventListener('click',function(){if(poster)poster.style.opacity='0';play.style.display='none';if(grad)grad.style.opacity='0';if(cap)cap.style.opacity='0';video.setAttribute('controls','');video.play().catch(function(){});});});})();
 </script>
 </body>
 </html>
